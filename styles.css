@@ -281,6 +281,59 @@ a {
   padding: 12px 0 76px;
 }
 
+.policy-group {
+  scroll-margin-top: 96px;
+}
+
+.policy-group + .policy-group {
+  margin-top: 48px;
+}
+
+.policy-group[hidden] {
+  display: none;
+}
+
+.group-header {
+  padding-bottom: 14px;
+  margin-bottom: 6px;
+  border-bottom: 2px solid var(--border);
+}
+
+.group-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.group-title {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+  font-size: 1.32rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.group-count {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--luma-primary);
+  background: var(--luma-tint);
+  padding: 5px 11px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(25, 116, 233, 0.14);
+}
+
+.group-desc {
+  margin: 6px 0 0;
+  font-size: 0.93rem;
+  color: var(--text-muted);
+}
+
 .policy-grid {
   column-count: 2;
   column-gap: 56px;
@@ -322,9 +375,16 @@ a {
   min-width: 0;
 }
 
+.policy-title-line {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
 .policy-title {
   font-size: 1.04rem;
-  font-weight: 500;
+  font-weight: 600;
   color: var(--luma-primary);
   line-height: 1.35;
   transition: color 0.18s ease;
@@ -334,9 +394,45 @@ a {
   color: var(--luma-cobalt);
 }
 
+.badge-verified {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.badge-verified svg {
+  width: 17px;
+  height: 17px;
+  display: block;
+}
+
+.badge-staff {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: #15803d;
+  background: #ecfdf3;
+  border: 1px solid #bbf7d0;
+  flex-shrink: 0;
+  line-height: 1.4;
+}
+
+.badge-staff svg {
+  width: 13px;
+  height: 13px;
+  display: block;
+}
+
 .policy-meta {
-  font-size: 0.83rem;
+  font-size: 0.84rem;
   color: var(--text-muted);
+  line-height: 1.45;
 }
 
 .policy-btn {
